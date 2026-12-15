@@ -1,0 +1,3 @@
+[submodule "client-room-skill"]
+	path = client-room-skill
+	url = https://github.com/alexyc9381/client-room-skill.git
